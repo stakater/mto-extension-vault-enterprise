@@ -1,0 +1,20 @@
+# mto-docs merges content/ into the MTO docs site at build time
+# (stakater/mto-docs, merge.yaml). This nav sets the page order there.
+# Links to MTO pages are written relative to the merged path
+# <slug>/<folder>/<page>.md, for example ../../concepts/tenant.md.
+site_name: Vault Enterprise extension
+docs_dir: content
+nav:
+  - About:
+      - about/overview.md
+  - Installation:
+      - installation/installation.md
+  - Concepts:
+      - concepts/secrets-and-sharing.md
+      - concepts/delivery-and-login.md
+      - concepts/security.md
+  - How-to Guides:
+      - how-to-guides/giving-an-application-a-secret.md
+      - how-to-guides/operating.md
+  - Reference:
+      - reference/reference.md
