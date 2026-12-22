@@ -13,7 +13,7 @@ The sister project for OpenBao is `stakater/mto-extension-openbao`; its charts a
 | [charts/mto-extension-vault-enterprise-bootstrap/](charts/mto-extension-vault-enterprise-bootstrap/) | once per cluster | Watches `Tenant` CRs, fans out one child TI per tenant per slice, renders the shared Vault namespace, creates the VCO login ServiceAccount. |
 | [charts/mto-extension-vault-enterprise/](charts/mto-extension-vault-enterprise/) | never by hand | Per-tenant template, pulled and rendered by template-operator-v2. |
 
-[charts/README.md](charts/README.md) is the user-facing documentation.
+[charts/README.md](charts/README.md) is the user-facing documentation. [content/](content/) is the published user guide: [stakater/mto-docs](https://github.com/stakater/mto-docs) merges it into the MTO docs site. Update it when a change alters what users see.
 
 ## VCO facts the design depends on
 
