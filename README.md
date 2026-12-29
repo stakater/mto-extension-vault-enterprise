@@ -14,6 +14,7 @@ v1.0.3 or later (see
 | Path | What |
 |---|---|
 | [charts/](charts/) | the two charts and their user documentation |
+| [content/](content/) | the published user guide: [stakater/mto-docs](https://github.com/stakater/mto-docs) merges it into the MTO docs site; update it when a change alters what users see |
 | [hack/chart-render-tests.sh](hack/chart-render-tests.sh) | the render tests (39 checks) — the quality gate |
 | [hack/crd-validate/](hack/crd-validate/) | validates rendered VCO CRs through the apiserver's admission pipeline |
 | [hack/render-fixtures/](hack/render-fixtures/) | fixtures and the golden render |
